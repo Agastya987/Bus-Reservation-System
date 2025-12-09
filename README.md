@@ -1,16 +1,16 @@
 # C Project – Bus Seat Reservation System
 
 ### *By:* 
-Shreyansh Negi 
-Agastya Lakhera
-Sarthak Singh
-Aanjanay Vijay
+      Shreyansh Negi 
+      Agastya Lakhera
+      Sarthak Singh
+      Aanjanay Vijay
 
 ### *SAP ID:*
-590022469    
-590025520
-590022458
-590026068
+      590022469    
+      590025520
+      590022458
+      590026068
 ---
 
 ## 📌 Project Overview
